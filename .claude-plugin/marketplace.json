@@ -1,0 +1,11 @@
+{
+  "name": "mypresta",
+  "owner": { "name": "MyPresta" },
+  "plugins": [
+    {
+      "name": "prestashop-modules",
+      "source": "./plugins/prestashop-modules",
+      "description": "PrestaShop module catalog from mypresta.eu"
+    }
+  ]
+}

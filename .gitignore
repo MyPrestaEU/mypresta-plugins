@@ -1,0 +1,9 @@
+# Lokalne pliki i sekrety
+.env
+*.key
+mpk_*
+.claude/settings.local.json
+
+# System
+Thumbs.db
+desktop.ini

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "prestashop-modules": {
+      "type": "http",
+      "url": "https://mypresta.eu/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MYPRESTA_API_KEY:-}"
+      }
+    }
+  }
+}

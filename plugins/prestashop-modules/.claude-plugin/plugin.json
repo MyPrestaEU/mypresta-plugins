@@ -1,0 +1,10 @@
+{
+  "name": "prestashop-modules",
+  "displayName": "MyPresta Modules",
+  "version": "0.1.0",
+  "description": "Search the PrestaShop module catalog on mypresta.eu, read documentation, buy modules, and get download links. Paid module files are downloaded only in the browser after accepting the EULA.",
+  "author": { "name": "MyPresta" },
+  "homepage": "https://mypresta.eu",
+  "license": "Proprietary",
+  "keywords": ["prestashop", "modules", "mypresta"]
+}
