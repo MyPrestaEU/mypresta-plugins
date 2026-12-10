@@ -1,6 +1,27 @@
-# MyPresta Modules: plugin for Claude Code and Codex
+# PrestaShop Modules by MyPresta: plugin for Claude Code and Codex
+
+This plugin is made by MyPresta and is not an official PrestaShop product. It connects Claude to the module catalog on mypresta.eu: you can search modules, read their documentation, place orders, and get download links.
 
 One MCP server at `https://mypresta.eu/mcp` and one skill, wrapped in manifests for each client.
+
+## What the tools can do
+
+Read this list before you connect the plugin. Each tool is described in plain words.
+
+| Tool | What it does | Changes something? |
+|------|--------------|--------------------|
+| `search_modules` | Searches the catalog by a phrase or problem | No |
+| `get_module_details` | Shows features, requirements and changelog of a module | No |
+| `get_module_docs` | Shows the documentation of a module | No |
+| `create_checkout` | Creates an order for paid modules, only after you confirm the module names and the amount | Creates an order (can lead to payment) |
+| `check_order_status` | Shows the status of your order | No |
+| `get_download_page` | Returns a link to the download page for your order or a free module | No |
+| `list_purchased_modules` | Lists modules you have bought (needs a paired account) | No |
+| `start_device_login` | Starts pairing your account in the browser | Starts a login request |
+| `poll_device_login` | Checks whether pairing was approved | No |
+| `renew_access` | Renews the access token used for account tools | Changes the stored access |
+
+The plugin does not send messages, publish content, or delete data. Paid module files are never downloaded by the tools. You download them yourself in the browser after accepting the license. Claude does not accept licenses for you.
 
 ## Structure
 
