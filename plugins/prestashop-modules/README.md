@@ -7,7 +7,7 @@ One MCP server at `https://mypresta.eu/mcp` and one skill, wrapped in manifests 
 | File | For | Status |
 |------|-----|--------|
 | `.claude-plugin/plugin.json` | Claude Code | matches the documentation |
-| `.mcp.json` | Claude Code | matches the documentation (`${VAR:-}` in the header) |
+| `.mcp.json` | Claude Code | matches the documentation (`${user_config.api_key}` in the header) |
 | `plugin.json` + `mcp.json` (root) | Codex (recommended format) | matches the documentation |
 | `skills/prestashop-modules/SKILL.md` | all clients | shared skill |
 
@@ -29,7 +29,6 @@ claude plugin install prestashop-modules@mypresta
 
 ## API key (optional)
 
-Public tools (search, details, documentation) work without a key. Account tools require `MYPRESTA_API_KEY`. You get the key by pairing in the browser (`start_device_login`). You never type a password.
+Public tools (search, details, documentation) work without a key. Account tools require an API key. Claude Code asks for it when you enable the plugin (`api_key` in `userConfig`, stored as sensitive). You get the key by pairing in the browser (`start_device_login`). You never type a password into the chat.
 
-- Claude Code: `export MYPRESTA_API_KEY=...` before starting the client.
 - Codex: auth setup is not verified yet, so it is not documented here.

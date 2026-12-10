@@ -6,5 +6,13 @@
   "author": { "name": "MyPresta" },
   "homepage": "https://mypresta.eu",
   "license": "Proprietary",
-  "keywords": ["prestashop", "modules", "mypresta"]
+  "keywords": ["prestashop", "modules", "mypresta"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "MyPresta API key",
+      "description": "Optional. Needed only for account tools (purchased modules, checkout, download links). Public search works without it. Get it by pairing in the browser.",
+      "sensitive": true
+    }
+  }
 }

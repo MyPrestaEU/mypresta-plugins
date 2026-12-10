@@ -1,6 +1,7 @@
 {
   "name": "mypresta",
   "owner": { "name": "MyPresta" },
+  "description": "Official plugins from MyPresta (mypresta.eu): PrestaShop module catalog, documentation and purchases.",
   "plugins": [
     {
       "name": "prestashop-modules",
