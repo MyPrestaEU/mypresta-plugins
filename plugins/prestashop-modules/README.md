@@ -21,7 +21,15 @@ Read this list before you connect the plugin. Each tool is described in plain wo
 | `poll_device_login` | Checks whether pairing was approved | No |
 | `renew_access` | Renews the access token used for account tools | Changes the stored access |
 
-The plugin does not send messages, publish content, or delete data. Paid module files are never downloaded by the tools. You download them yourself in the browser after accepting the license. Claude does not accept licenses for you.
+### Summary by action type
+
+- **Send:** none. No tool sends messages or emails.
+- **Publish:** none. No tool publishes content on your behalf.
+- **Delete:** none. No tool deletes data, orders or modules.
+- **Pay:** `create_checkout` creates an order that can lead to payment. It runs only after you confirm the module names and the amount.
+- **Change access:** `start_device_login`, `poll_device_login` and `renew_access` handle the browser pairing of your account and the access token stored by the plugin. Nothing else changes account access.
+
+Paid module files are never downloaded by the tools. You download them yourself in the browser after accepting the license. Claude does not accept licenses for you.
 
 ## Structure
 
