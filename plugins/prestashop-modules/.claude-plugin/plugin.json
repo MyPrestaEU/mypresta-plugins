@@ -2,7 +2,7 @@
   "name": "prestashop-modules",
   "displayName": "PrestaShop Modules by MyPresta",
   "version": "0.1.0",
-  "description": "Search and read PrestaShop modules from the mypresta.eu catalog, and place orders after your confirmation.",
+  "description": "Find PrestaShop modules from the mypresta.eu catalog by problem, compare features and requirements, read the docs, and place orders only after you confirm the price. Search needs no account.",
   "author": { "name": "MyPresta" },
   "homepage": "https://mypresta.eu",
   "privacyPolicyUrl": "https://mypresta.eu/cookies-privacy-policy.html",
