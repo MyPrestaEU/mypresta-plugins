@@ -2,7 +2,7 @@
   "name": "mypresta",
   "plugins": [
     {
-      "name": "prestashop-modules",
+      "name": "prestashop-modules-from-mypresta",
       "source": { "source": "local", "path": "./plugins/prestashop-modules" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"

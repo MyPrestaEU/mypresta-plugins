@@ -1,18 +1,18 @@
-# prestashop-modules
+# prestashop-modules-from-mypresta
 
-A MyPresta plugin catalog for AI clients. Currently one plugin: **prestashop-modules**, the PrestaShop module catalog from mypresta.eu.
+A MyPresta plugin catalog for AI clients. Currently one plugin: **prestashop-modules-from-mypresta**, the PrestaShop module catalog from mypresta.eu.
 
 ## Plugins
 
 | Plugin | Description | Clients |
 |---|---|---|
-| [prestashop-modules](plugins/prestashop-modules/README.md) | Module search, documentation, orders with browser payment, downloads after EULA acceptance | Claude Code, Codex |
+| [prestashop-modules-from-mypresta](plugins/prestashop-modules/README.md) | Module search, documentation, orders with browser payment, downloads after EULA acceptance | Claude Code, Codex |
 
 ## Install in Claude Code
 
 ```powershell
 claude plugin marketplace add MyPrestaEU/mypresta-plugins
-claude plugin install prestashop-modules@mypresta
+claude plugin install prestashop-modules-from-mypresta@mypresta
 ```
 
 Account tools require an API key. See the [plugin README](plugins/prestashop-modules/README.md).

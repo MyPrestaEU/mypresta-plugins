@@ -43,7 +43,7 @@ Marketplace files at the repository root:
 ```powershell
 claude plugin validate .
 claude plugin marketplace add .
-claude plugin install prestashop-modules@mypresta
+claude plugin install prestashop-modules-from-mypresta@mypresta
 ```
 
 **Codex:** `codex plugin marketplace add .`, then install from the plugin directory in the desktop app.

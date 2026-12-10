@@ -4,7 +4,7 @@
   "description": "Official plugins from MyPresta (mypresta.eu): PrestaShop module catalog, documentation and purchases.",
   "plugins": [
     {
-      "name": "prestashop-modules",
+      "name": "prestashop-modules-from-mypresta",
       "source": "./plugins/prestashop-modules",
       "description": "PrestaShop module catalog from mypresta.eu"
     }
